@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: swarmstamp-check
+        name: SwarmStamp customer-claim check
+        entry: swarmstamp check examples/safe-reply.md --packet swarmstamp-runs/<packet>
+        language: system
+        pass_filenames: false

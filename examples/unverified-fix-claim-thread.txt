@@ -1,0 +1,3 @@
+Acme: Users get a 500 after SSO login on Chrome.
+Support: We think the auth callback is failing.
+Support draft: This is fixed now and will not happen again.

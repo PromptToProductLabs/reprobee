@@ -1,0 +1,17 @@
+[project]
+name = "reprobee"
+version = "0.1.0"
+description = "Local-first support case binder and proof packet compiler."
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.0"]
+
+[project.scripts]
+swarmstamp = "swarmstamp.cli:main"
+reprobee = "swarmstamp.cli:main"
+
+[tool.setuptools.package-data]
+swarmstamp = ["templates/*.tmpl"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

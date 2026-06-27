@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReproBee — Support Case Binder Demo</title>
+<style>
+:root{--paper:#f8f1df;--folder:#d9ad57;--ink:#282114;--muted:#66573a;--line:#6c5832;--red:#a6382d;--green:#386c43;--cream:#fff9ea;}
+*{box-sizing:border-box} body{margin:0;background:#eadbb8;color:var(--ink);font:16px/1.45 Georgia,'Times New Roman',serif;padding:28px}.wrap{max-width:1180px;margin:0 auto}.binder{background:var(--paper);border:2px solid var(--line);box-shadow:9px 11px 0 rgba(67,47,18,.28);padding:28px;position:relative}.binder:before{content:'CASE BINDER';position:absolute;top:-18px;left:24px;background:var(--folder);border:2px solid var(--line);padding:6px 18px;font:bold 13px system-ui,sans-serif;letter-spacing:.08em}.top{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:start}.memo{background:var(--cream);border:1px solid var(--line);padding:18px}.stamp{display:inline-block;transform:rotate(-3deg);border:4px solid var(--red);color:var(--red);padding:8px 14px;font:bold 20px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;margin:12px 0}h1{font-size:50px;line-height:.98;margin:18px 0 12px;letter-spacing:-.03em}h2{font:800 18px/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:0 0 12px}p{font-size:18px;color:var(--muted)}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.tab{background:#fffaf0;border:1px solid var(--line);min-height:150px}.tab b{display:block;background:var(--folder);border-bottom:1px solid var(--line);padding:8px 12px;font:800 13px system-ui,sans-serif;text-transform:uppercase}.tab p{padding:0 12px;font-size:15px}.score{display:grid;grid-template-columns:1fr 1fr;gap:18px}.paper{background:#fffaf0;border:1px solid var(--line);padding:16px}pre{white-space:pre-wrap;font:14px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;margin:0}.good{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}.journey{border-top:2px solid var(--line);margin-top:22px;padding-top:16px;font:17px/1.4 system-ui,sans-serif}@media(max-width:850px){body{padding:14px}.top,.score{grid-template-columns:1fr}.tabs{grid-template-columns:1fr}h1{font-size:36px}.binder{padding:20px}}
+</style>
+</head>
+<body><main class="wrap"><article class="binder">
+<section class="top">
+<div>
+<div class="stamp">Do not send</div>
+<h1>ReproBee turns messy support threads into reusable case binders.</h1>
+<p><b>Problem:</b> customer facts get buried in long support threads. <b>Solution:</b> ReproBee creates a printable Story / Proof / Handoff / Score binder before anyone promises a fix.</p>
+</div>
+<div class="memo"><h2>60-second run</h2><pre>$ reprobee capture support-thread.txt
+✓ Story created
+✓ Proof quotes linked
+✓ Handoff card scrubbed
+✓ Reply scorecard ready
+
+$ reprobee score case --answer reply.md
+<span class="bad">Claim check: FAIL</span>
+“This is fixed now” needs proof.</pre></div>
+</section>
+<section class="tabs">
+<div class="tab"><b>Story</b><p>What happened, in plain English, with quote IDs attached.</p></div>
+<div class="tab"><b>Proof</b><p>Which facts are supported, which facts are missing, and what private data was covered.</p></div>
+<div class="tab"><b>Handoff</b><p>A paste-ready card for GitHub, Linear, Slack, an engineer, or a coding tool.</p></div>
+<div class="tab"><b>Score</b><p>A red-pencil check that blocks unsupported customer-facing claims.</p></div>
+</section>
+<section class="score">
+<div class="paper"><h2>Unsafe reply caught</h2><pre><span class="bad">DO NOT SEND</span>
+Claim: “This is fixed now and will not happen again.”
+Why: no proof-of-fix attached.
+Safer: “We are testing a fix and will confirm once verified.”</pre></div>
+<div class="paper"><h2>Durable proof packet</h2><pre><span class="good">READY TO HAND OFF</span>
+- binder.html
+- story.md
+- proof.md
+- handoff-card.md
+- scorecard.md
+- privacy-map.yml
+- proof.json
+- GitHub/Linear issue body</pre></div>
+</section>
+<p class="journey"><b>Concept:</b> proof before automation. Before asking an AI tool, agent, or teammate to solve a support issue, first package the case with evidence, privacy boundaries, and stop conditions.</p>
+</article></main></body></html>

@@ -1,0 +1,5 @@
+Acme: Users get a 500 after SSO login on Chrome.
+Acme: This blocks our sales demo today.
+Support: Please share steps.
+Acme: Open app.acme.test, click SSO, redirect loops then 500.
+Engineer: I can reproduce on staging with Chrome 126.

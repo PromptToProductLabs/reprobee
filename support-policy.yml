@@ -1,0 +1,11 @@
+version: default-v0
+claim_packs:
+  - resolution
+  - root-cause
+  - refund-sla
+  - security-privacy
+  - timeline-eta
+allowed_safe_language:
+  - we are investigating
+  - we are testing
+  - we will confirm once verified

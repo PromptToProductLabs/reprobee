@@ -1,0 +1,18 @@
+# Claim Redlines
+
+Summary: $supported_count supported, $inferred_count inferred, $needs_human_count needs-human, $blocked_count blocked.
+
+## Blocked claims
+$blocked_claims_md
+
+## Needs human review
+$needs_human_md
+
+## Safe rewrites
+$safe_rewrites_md
+
+## Evidence gaps
+$evidence_gaps_md
+
+## Diagnostics
+Re-run: `swarmstamp bless <packet> --note "..." --by <name>` then `swarmstamp check <reply> --packet <packet>`.

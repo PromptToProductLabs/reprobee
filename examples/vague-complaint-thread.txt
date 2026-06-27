@@ -1,0 +1,3 @@
+Customer: It is broken again.
+Support: Can you share the error and browser?
+Customer: Not sure, users are annoyed.

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+
+# Local generated runs
+runs/
+demo-runs-smoke/
+newsletter-demo/
+
+# here.now local publish state
+.herenow/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

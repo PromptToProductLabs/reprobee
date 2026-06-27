@@ -1,0 +1,49 @@
+# $title
+
+Stamp Score: **$score**
+
+Evidence Budget: $quote_count quotes / $signal_count signals / $link_count links / $missing_count missing facts / $blocked_count blocked claims
+
+Policy Used: default-v0
+
+Source Hash: `$source_sha`
+
+## TLDR
+A local Support Proof Envelope for $customer_label in `$area_label` with severity `$severity_label`.
+
+## Confirmed facts
+$facts_md
+
+## Assumptions / inferences
+- Product area and severity are operator-supplied unless quoted above.
+
+## Missing facts / customer questions
+$missing_md
+
+## Evidence highlights
+$quotes_md
+
+## Claim Firewall summary
+$claim_summary
+
+## Timeline
+$quotes_md
+
+## Reproduction clues
+$repro_clues_md
+
+## Agent/human next actions
+- Reproduce using only the scrubbed facts in `repro-capsule.md`.
+- Ask missing questions before promising a fix.
+- Run `swarmstamp check` before sending customer replies.
+
+## Definition of done
+- Reproduction attempted or verified.
+- Customer-safe reply has zero blocked claims.
+- Any resolution/root-cause claim has a bless note.
+
+## Customer reply safety notes
+- Avoid fixed/resolved/root-cause/refund/SLA/security/ETA claims until supported.
+
+## Adapter snippets
+See `adapters/github-issue-body.md`.
